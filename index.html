@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hanan’s Sweets</title>
+    <link rel="icon" type="image/png" href="images/logo.png" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="menu.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  </head>
+  <body class="bg-amber-50 text-stone-800 font-sans">
+    <!-- Navbar -->
+    <nav class="bg-amber-100 fixed w-full top-0 left-0 shadow z-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex justify-between items-center h-16">
+          <!-- Logo / Brand -->
+          <a href="#hero" class="flex items-center space-x-2">
+            <img
+              src="images/logo.png"
+              alt="Hanan's Sweets Logo"
+              class="h-10 w-10 object-contain"
+            />
+            <span
+              class="text-2xl font-bold text-rose-700"
+              style="font-family: 'Pacifico', cursive; font-weight: 400"
+              >Hanan's Sweets</span
+            >
+          </a>
+          <ul class="hidden md:flex space-x-6 text-rose-600 font-semibold">
+            <li>
+              <a href="#hero" class="hover:text-rose-700 transition">Home</a>
+            </li>
+            <li>
+              <a href="#about" class="hover:text-rose-700 transition">About</a>
+            </li>
+            <li>
+              <a href="#menu" class="hover:text-rose-700 transition">Menu</a>
+            </li>
+            <li>
+              <a href="#testimonials" class="hover:text-rose-700 transition"
+                >Reviews</a
+              >
+            </li>
+            <li>
+              <a href="#contact" class="hover:text-rose-700 transition"
+                >Contact</a
+              >
+            </li>
+          </ul>
+          <div class="md:hidden">
+            <button id="menu-btn" class="text-rose-700 focus:outline-none">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden px-4 pb-4">
+        <ul class="space-y-2 text-stone-700 font-semibold">
+          <li>
+            <a href="#hero" class="block hover:text-rose-700 transition"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a href="#about" class="block hover:text-rose-700 transition"
+              >About</a
+            >
+          </li>
+          <li>
+            <a href="#menu" class="block hover:text-rose-700 transition"
+              >Menu</a
+            >
+          </li>
+          <li>
+            <a href="#testimonials" class="block hover:text-rose-700 transition"
+              >Reviews</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="block hover:text-rose-700 transition"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+    </script>
+
+    <!-- Hero Section -->
+    <header
+      id="hero"
+      class="text-center h-screen bg-cover bg-center bg-no-repeat relative flex items-center justify-center"
+      style="background-image: url('images/hero.jpg')"
+    >
+      <!-- Overlay for better text visibility -->
+      <div class="absolute inset-0 bg-black/25"></div>
+
+      <div class="relative z-10">
+        <h1
+          class="text-5xl md:text-6xl font-bold text-white mb-4"
+          style="font-family: 'Pacifico', cursive; font-weight: 400"
+        >
+          Welcome To Hanan’s Sweets
+        </h1>
+        <p class="text-xl md:text-2xl text-rose-700 mb-8 italic">
+          Homemade with Love & Pure Ingredients
+        </p>
+        <a
+          href="#menu"
+          class="bg-rose-600 text-white px-8 py-4 rounded-full hover:bg-rose-700 transition text-lg"
+        >
+          View Menu
+        </a>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section
+      id="about"
+      class="max-w-6xl mx-auto px-4 py-16 flex flex-col md:flex-row items-center gap-8"
+    >
+      <div class="md:w-1/2">
+        <img
+          src="images/about-photo.jpg"
+          alt="Hanan Abdelaziz"
+          class="rounded-2xl shadow-lg w-full"
+        />
+      </div>
+
+      <div class="md:w-1/2 text-center md:text-left">
+        <h2
+          class="text-4xl font-bold text-rose-700 mb-6"
+          style="font-family: 'Pacifico', cursive; font-weight: 400"
+        >
+          About Me
+        </h2>
+        <p
+          class="text-lg md:text-xl text-stone-800 leading-relaxed mb-4"
+          style="font-family: 'Montserrat', sans-serif; font-weight: 400"
+        >
+          I’m <strong>Hanan Abdelaziz</strong>, a passionate home baker with
+          over <strong>15 years of experience</strong> in the art of homemade
+          sweets. I believe that great taste starts with great ingredients —
+          that’s why I use only premium-quality materials and pure ghee to
+          ensure authentic flavor in every bite. At
+          <strong>Hanan’s Sweets</strong>, every dessert is freshly made with
+          love and care — from cakes and cookies to cheesecakes and traditional
+          treats. My goal is to bring a touch of happiness to every occasion and
+          let you taste the warmth of homemade goodness.
+        </p>
+        <p
+          class="text-lg md:text-xl text-stone-800 italic"
+          style="font-family: 'Pacifico', cursive; font-weight: 300"
+        >
+          "Homemade with love
+          <i class="fa-solid fa-heart text-rose-600"></i> Baked fresh daily"
+        </p>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="bg-white py-12">
+      <div class="max-w-5xl mx-auto px-4">
+        <h2
+          class="text-4xl font-bold text-rose-700 mb-8 text-center"
+          style="font-family: 'Pacifico', cursive; font-weight: 400"
+        >
+          Menu
+        </h2>
+        <div
+          id="menuContainer"
+          class="grid sm:grid-cols-2 md:grid-cols-3 gap-6"
+        ></div>
+        <div class="text-center mt-6">
+          <button
+            id="showMoreBtn"
+            class="bg-rose-600 text-white px-6 py-3 rounded-full hover:bg-rose-700 transition"
+          >
+            Show More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section
+      id="testimonials"
+      class="py-16 bg-gradient-to-b from-amber-100 via-rose-50 to-amber-100 relative overflow-hidden"
+    >
+      <h2
+        class="text-3xl md:text-4xl font-bold text-rose-700 mb-4 text-center"
+        style="font-family: 'Pacifico', cursive; font-weight: 400"
+      >
+        Special Moments with Hanan's Sweets
+      </h2>
+      <p
+        class="text-base md:text-lg lg:text-xl text-stone-800 leading-relaxed mb-8 text-center"
+        style="font-family: 'Montserrat', sans-serif; font-weight: 400"
+      >
+        With you in all moments
+      </p>
+
+      <!-- Slider Container -->
+      <div
+        class="max-w-6xl mx-auto relative flex items-center justify-center px-4"
+      >
+        <!-- Prev Button -->
+        <button
+          id="prev-btn"
+          class="absolute left-2 sm:left-4 md:left-8 bg-rose-600 text-white p-2 sm:p-3 md:p-4 rounded-full shadow-lg hover:bg-rose-700 transition z-10"
+        >
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <!-- Slides -->
+        <div
+          id="testimonial-slides"
+          class="relative w-full sm:w-[85%] md:w-[70%] lg:w-[60%] h-[280px] sm:h-[400px] md:h-[520px] rounded-2xl overflow-hidden flex items-center justify-center"
+        >
+          <!-- Slide 1 -->
+          <div
+            class="absolute inset-0 opacity-100 transition-opacity duration-1000 flex flex-col items-center justify-between py-2 sm:py-4"
+          >
+            <img
+              src="images/butterfly cup cake.jpeg"
+              alt="Cupcakes"
+              class="w-full h-[200px] sm:h-[300px] md:h-[450px] object-cover rounded-xl"
+            />
+            <div
+              class="text-rose-600 text-center px-2 sm:px-4 text-sm sm:text-base md:text-lg font-medium"
+            >
+              “The cupcakes are heavenly! You can really taste the homemade
+              love.”
+              <br />
+              <span
+                class="italic text-stone-800 text-xs sm:text-sm md:text-base"
+                >– Sara M.</span
+              >
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div
+            class="absolute inset-0 opacity-0 transition-opacity duration-1000 flex flex-col items-center justify-between py-2 sm:py-4"
+          >
+            <img
+              src="images/baby blue mini cake.jpeg"
+              alt="Mini cakes"
+              class="w-full h-[200px] sm:h-[300px] md:h-[450px] object-cover rounded-xl"
+            />
+            <div
+              class="text-rose-600 text-center px-2 sm:px-4 text-sm sm:text-base md:text-lg font-medium"
+            >
+              “These mini cakes made my kids' day! So cute and delicious.”
+              <br />
+              <span
+                class="italic text-stone-800 text-xs sm:text-sm md:text-base"
+                >– Ahmed K.</span
+              >
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div
+            class="absolute inset-0 opacity-0 transition-opacity duration-1000 flex flex-col items-center justify-between py-2 sm:py-4"
+          >
+            <img
+              src="images/torta.jpeg"
+              alt="Cheesecake slice"
+              class="w-full h-[200px] sm:h-[300px] md:h-[450px] object-cover rounded-xl"
+            />
+            <div
+              class="text-rose-600 text-center px-2 sm:px-4 text-sm sm:text-base md:text-lg font-medium"
+            >
+              “The cheesecake melts in your mouth — perfection in every bite!”
+              <br />
+              <span
+                class="italic text-stone-800 text-xs sm:text-sm md:text-base"
+                >– Mariam L.</span
+              >
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div
+            class="absolute inset-0 opacity-0 transition-opacity duration-1000 flex flex-col items-center justify-between py-2 sm:py-4"
+          >
+            <img
+              src="images/cake pops.jpeg"
+              alt="Cake Pops"
+              class="w-full h-[200px] sm:h-[300px] md:h-[450px] object-cover rounded-xl"
+            />
+            <div
+              class="text-rose-600 text-center px-2 sm:px-4 text-sm sm:text-base md:text-lg font-medium"
+            >
+              “Beautifully decorated and tastes amazing — pure elegance!”
+              <br />
+              <span
+                class="italic text-stone-800 text-xs sm:text-sm md:text-base"
+                >– Lina S.</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Next Button -->
+        <button
+          id="next-btn"
+          class="absolute right-2 sm:right-4 md:right-8 bg-rose-600 text-white p-2 sm:p-3 md:p-4 rounded-full shadow-lg hover:bg-rose-700 transition z-10"
+        >
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- Dots Indicators -->
+      <div class="flex justify-center mt-4 md:mt-6 gap-2">
+        <span
+          class="dot w-2 h-2 md:w-3 md:h-3 rounded-full bg-rose-600 opacity-100"
+        ></span>
+        <span
+          class="dot w-2 h-2 md:w-3 md:h-3 rounded-full bg-rose-600 opacity-40"
+        ></span>
+        <span
+          class="dot w-2 h-2 md:w-3 md:h-3 rounded-full bg-rose-600 opacity-40"
+        ></span>
+        <span
+          class="dot w-2 h-2 md:w-3 md:h-3 rounded-full bg-rose-600 opacity-40"
+        ></span>
+      </div>
+    </section>
+
+    <!-- Slider JS -->
+    <script>
+      const slides = document.querySelectorAll("#testimonial-slides > div");
+      const dots = document.querySelectorAll(".dot");
+      let current = 0;
+      let slideInterval;
+
+      function showSlide(index) {
+        slides.forEach((slide, i) => {
+          slide.style.opacity = i === index ? "1" : "0";
+          dots[i].style.opacity = i === index ? "1" : "0.4";
+        });
+      }
+
+      function nextSlide() {
+        current = (current + 1) % slides.length;
+        showSlide(current);
+      }
+
+      function prevSlide() {
+        current = (current - 1 + slides.length) % slides.length;
+        showSlide(current);
+      }
+
+      document.getElementById("next-btn").addEventListener("click", () => {
+        nextSlide();
+        resetInterval();
+      });
+
+      document.getElementById("prev-btn").addEventListener("click", () => {
+        prevSlide();
+        resetInterval();
+      });
+
+      function startInterval() {
+        slideInterval = setInterval(nextSlide, 8000);
+      }
+
+      function resetInterval() {
+        clearInterval(slideInterval);
+        startInterval();
+      }
+
+      showSlide(0);
+      startInterval();
+    </script>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12 bg-white px-4 sm:px-8">
+      <h2
+        class="text-3xl sm:text-4xl font-bold text-rose-700 mb-4 text-center"
+        style="font-family: 'Pacifico', cursive; font-weight: 400"
+      >
+        Contact Me
+      </h2>
+
+      <div class="text-center">
+        <p
+          class="text-base sm:text-lg text-stone-800 leading-relaxed mb-4"
+          style="font-family: 'Montserrat', sans-serif; font-weight: 400"
+        >
+          Have a question or want to place an order? Send me a message!
+        </p>
+
+        <form
+          id="contactForm"
+          class="w-full max-w-md mx-auto bg-amber-100 p-6 sm:p-8 rounded-xl shadow-md"
+        >
+          <input
+            type="text"
+            name="from_name"
+            placeholder="Your Name"
+            class="w-full border border-stone-300 rounded-lg p-3 mb-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-rose-400"
+            required
+          />
+          <input
+            type="email"
+            name="from_email"
+            placeholder="Your Email"
+            class="w-full border border-stone-300 rounded-lg p-3 mb-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-rose-400"
+            required
+          />
+          <textarea
+            name="message"
+            placeholder="Your Message"
+            class="w-full border border-stone-300 rounded-lg p-3 mb-4 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-rose-400"
+            rows="4"
+            required
+          ></textarea>
+
+          <button
+            type="submit"
+            class="w-full sm:w-auto bg-rose-600 text-white px-6 py-3 rounded-full hover:bg-rose-700 transition font-medium"
+          >
+            Send Message
+          </button>
+        </form>
+
+        <div class="mt-6">
+          <a
+            href="https://wa.me/201062953864"
+            target="_blank"
+            class="inline-flex items-center gap-2 bg-green-600 text-white px-5 py-3 rounded-full hover:bg-green-700 transition text-sm sm:text-base"
+          >
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+            WhatsApp Me
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      emailjs.init("Y3b3Ov1qiBRUP3nak");
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          emailjs
+            .sendForm("service_yddnqqe", "template_7wnmjr4", this)
+            .then(() => {
+              alert("The message is sent successfully");
+              this.reset();
+            })
+            .catch((error) => {
+              alert("Error has occured while sending: " + error.text);
+            });
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer class="text-center py-6 bg-amber-200 mt-12 text-stone-700">
+      <p class="mb-3">
+        © 2025 Hanan’s Sweets — Made with
+        <i class="fa-solid fa-heart text-rose-600"></i>
+        by Shahira Helmy
+      </p>
+
+      <!-- Social Media Icons -->
+      <div class="flex justify-center gap-6 mt-3 text-2xl">
+        <!-- Facebook -->
+        <a
+          href="https://www.facebook.com/YOUR_PAGE"
+          target="_blank"
+          aria-label="Facebook"
+          class="text-blue-600 hover:text-blue-800 transition-colors"
+        >
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <!-- Instagram -->
+        <a
+          href="https://www.instagram.com/YOUR_PAGE"
+          target="_blank"
+          aria-label="Instagram"
+          class="text-pink-600 hover:text-pink-800 transition-colors"
+        >
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <!-- WhatsApp -->
+        <a
+          href="https://wa.me/YOUR_NUMBER"
+          target="_blank"
+          aria-label="WhatsApp"
+          class="text-green-600 hover:text-green-800 transition-colors"
+        >
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

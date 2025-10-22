@@ -1,0 +1,133 @@
+{
+  "menu": [
+    {
+      "category": "Cakes & Mini Cakes",
+      "items": [
+        {
+          "name": "Torta (Celebration Cake)",
+          "description": "Beautifully designed custom cakes made with love for birthdays, engagements, and all your special celebrations.",
+          "price": "400 - 900 EGP",
+          "image": "images/torta.jpeg"
+        },
+        {
+          "name": "Mini Cake",
+          "description": "Elegant, single-serve mini cakes — freshly baked and perfect for gifting or small celebrations.",
+          "price": "250 - 400 EGP",
+          "image": "images/one year mini cake.jpeg"
+        },
+        {
+          "name": "Fudge Cake",
+          "description": "A rich, moist chocolate cake layered with smooth fudge — pure chocolate indulgence in every bite.",
+          "price": "45 EGP (per piece)",
+          "image": "images/fudge cup cake.jpg"
+        },
+        {
+          "name": "Cupcake",
+          "description": "Soft, fluffy cupcakes with creamy frosting — available in various flavors and custom designs.",
+          "price": "35 EGP (per piece)",
+          "image": "images/girl cup cakes.jpeg"
+        },
+        {
+          "name": "Cake Pops",
+          "description": "Cute and delicious cake pops coated in chocolate — a fun treat for kids and parties.",
+          "price": "40 EGP (per piece)",
+          "image": "images/cake pops.jpeg"
+        },
+        {
+          "name": "Cheesecake",
+          "description": "Creamy and smooth cheesecake with a buttery base, topped with fresh flavors or fruit sauce.",
+          "price": "60 EGP (per piece)",
+          "image": "images/cheesecake.png"
+        }
+      ]
+    },
+    {
+      "category": "Cookies & Biscuits",
+      "items": [
+        {
+          "name": "Chocolate Biscuit",
+          "description": "Crunchy biscuits loaded with chocolate chunks — the perfect treat for chocolate lovers.",
+          "price": "310 EGP/kg",
+          "image": "images/Chocolate Biscuits.png"
+        },
+        {
+          "name": "Vanilla Biscuit",
+          "description": "Classic buttery cookies with a smooth vanilla flavor that melts in your mouth.",
+          "price": "280 EGP/kg",
+          "image": "images/vanilla-biscuts.png"
+        },
+        {
+          "name": "Anise Cookies",
+          "description": "Crispy, aromatic cookies infused with the delicate flavor of anise — light and delightful.",
+          "price": "220 EGP/kg",
+          "image": "images/Anise-biscuits2.jpg"
+        },
+        {
+          "name": "Bimbo Biscuit",
+          "description": "Crispy outside and soft inside — the famous Bimbo biscuits everyone loves.",
+          "price": "300 EGP/kg",
+          "image": "images/Bimbo Biscuits.png"
+        },
+        {
+          "name": "Biscuit Sticks",
+          "description": "Crispy golden sticks, lightly sweetened — perfect for dipping in coffee or chocolate.",
+          "price": "250 EGP/kg",
+          "image": "images/Biscuit Sticks.png"
+        },
+        {
+          "name": "Coffee Biscuit",
+          "description": "Lightly roasted, coffee-flavored biscuits — an irresistible match with your morning cup.",
+          "price": "230 EGP/kg",
+          "image": "images/Coffee Biscuits.jpeg"
+        }
+      ]
+    },
+    {
+      "category": "Traditional Treats",
+      "items": [
+        {
+          "name": "Kahk",
+          "description": "Traditional Egyptian cookies filled with nuts or malban — soft, crumbly, and full of festivity.",
+          "price": "210 EGP/kg",
+          "image": "images/Kahk.png"
+        },
+        {
+          "name": "Petit Four",
+          "description": "Elegant bite-sized butter cookies coated or filled with chocolate and jam — perfect for gatherings.",
+          "price": "250 EGP/kg",
+          "image": "images/Petit Four.png"
+        },
+        {
+          "name": "Ghorayeba",
+          "description": "Smooth, buttery cookies that melt instantly — a timeless favorite for all occasions.",
+          "price": "220 EGP/kg",
+          "image": "images/Ghorayeba.png"
+        },
+        {
+          "name": "Sablé",
+          "description": "Crisp and buttery French-style cookies with a delicate, melt-in-your-mouth texture.",
+          "price": "250 EGP/kg",
+          "image": "images/chocolate sable.jpeg"
+        },
+        {
+          "name": "Sablé with Nuts",
+          "description": "Premium sablé cookies topped with roasted nuts — rich, crunchy, and full of flavor.",
+          "price": "300 EGP/kg",
+          "image": "images/sable.jpeg"
+        },
+        {
+          "name": "Cookies",
+          "description": "Soft, chewy cookies with the perfect balance of sweetness and texture — freshly baked daily.",
+          "price": "230 EGP/kg",
+          "image": "images/cookies.jpg"
+        },
+        {
+          "name": "A Box of Various Sweets",
+          "description": "An assorted gift box filled with a delightful mix of Hanan’s signature sweets and cookies.",
+          "price": "550 EGP",
+          "image": "images/A box of various sweets.png"
+        }
+      ]
+    }
+  ]
+}
